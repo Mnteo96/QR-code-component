@@ -5,7 +5,7 @@ The main goal of this challenge was to practice basic **HTML** and **CSS**, as w
 
 ## Used technologies
 - HTML5
-- CSS3 (Flexbox)
+- CSS3
 
 ## What I learned
 - How to center a component both vertically and horizontally.
